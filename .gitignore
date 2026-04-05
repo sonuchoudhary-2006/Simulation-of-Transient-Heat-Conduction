@@ -1,0 +1,10 @@
+*.asv
+*.m~
+*.mex*
+*.mlappinstall
+*.mltbx
+slprj/
+*.autosave
+*.slxc
+codegen/
+*.fig
